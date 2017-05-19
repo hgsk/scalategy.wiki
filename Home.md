@@ -16,3 +16,15 @@
 
 - metaプロセスを立ち上げる
 - ゲームとmetaの描画をラップする？
+
+
+```
+UnityのGameObjectみたいなのをECS（Entity Component System）っていうらしい
+https://www.gamedev.net/resources/_/technical/game-programming/understanding-component-entity-systems-r3013
+
+libgdxにもある
+https://github.com/libgdx/ashley
+
+visuiというツールキットを調べていて知った
+https://www.reddit.com/r/gamedev/comments/3edb3u/viseditor_general_purpose_editor_for_2d_games/
+```

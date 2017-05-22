@@ -12,6 +12,8 @@
       - VisUI https://github.com/kotcrab/vis-editor/wiki/PopupMenu-and-MenuBar
       - OS非依存
       - libgdx依存じゃないツールは別プロセスで起動（`外部ツール`）
+      - markupできる gdx-lml https://github.com/czyzby/gdx-lml
+
   - ツール
     - Spriteエディタ（2D, UI）
       - overlap2d検討中
@@ -20,6 +22,15 @@
     - Terrainエディタ(3D)
       - mundus検討中
         - libGDXベースなので内部ツールに組み込めそう？
+- UndoSystem
+  - EditorでIntentを作成 -> Diff生成 -> TransactionにまとめてGameにCommitする
+- Gizmo & DataVisualization
+  - データ可視化のフレームワークを作るのが目的。
+  - 実際のゲームを動かしながらMachination的なシミュレーションができると良い
+  - gephiを使うと良さそう
+- GameSync https://www.slideshare.net/guerrillagames/creating-a-tools-pipeline-for-horizon-zero-dawn p.81
+  - UnrealでもLightingなんかはリビルドが必要なのでどうやったら可能なのか
+
 # dev
 
 - Metaを生成

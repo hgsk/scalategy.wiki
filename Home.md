@@ -2,7 +2,16 @@
 
 - ゲーム外のツールを提供する
   - マルチプロセス・マルチウィンドウ
-  - 全てのツールにアクセスできるメニュー
+    - LWJGL3で対応 http://www.badlogicgames.com/wordpress/?p=3870
+    - MetaはApplicationAdapterを提供。Dev側で管理
+  - ゲーム内に描画できるウィジェットを提供する
+    - VisUI
+       - JavaFXは使わない
+       - 全てlibGDX描画にすることでゲームの中でも外でも再利用できるように
+    - 全てのツールにアクセスできるメニュー
+      - VisUI https://github.com/kotcrab/vis-editor/wiki/PopupMenu-and-MenuBar
+      - OS非依存
+      - libgdx依存じゃないツールは別プロセスで起動（`外部ツール`）
   - ツール
     - Spriteエディタ（2D, UI）
       - overlap2d検討中
@@ -10,13 +19,11 @@
       - 既成プロジェクトなし。データ形式は一般的なものにしたい
     - Terrainエディタ(3D)
       - mundus検討中
-- ゲーム内に描画できるウィジェットを提供する
-
+        - libGDXベースなので内部ツールに組み込めそう？
 # dev
 
-- metaプロセスを立ち上げる
-- ゲームとmetaの描画をラップする？
-
+- Metaを生成
+- AppとMetaの描画をラップする
 
 ```
 UnityのGameObjectみたいなのをECS（Entity Component System）っていうらしい

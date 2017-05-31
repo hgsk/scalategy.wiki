@@ -46,3 +46,9 @@ https://github.com/libgdx/ashley
 visuiというツールキットを調べていて知った
 https://www.reddit.com/r/gamedev/comments/3edb3u/viseditor_general_purpose_editor_for_2d_games/
 ```
+
+
+# UndoSystem
+
+- Intent
+- Transaction with Embedded DB https://github.com/tonsky/datascript
